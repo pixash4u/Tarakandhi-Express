@@ -1,0 +1,6 @@
+{
+  "name": "Tarakandhi Express",
+  "description": "Mobile-first bus schedule, route, seat preview, and direct supervisor phone booking app for Tarakandhi Express.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
